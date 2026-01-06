@@ -5,7 +5,7 @@ body{
 }
 
 .boxx {
-    margin-top: 20px;
+    margin-top: 1.25rem;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -13,10 +13,10 @@ body{
 }
 
 .box {
-    width: 40px;
-    height: 40px;
+    width: 2.5rem;
+    height: 2.5rem;
     background-color: rgb(56, 55, 55);
-    border-radius: 40px;
+    border-radius: 2.5rem;
     cursor: pointer;
     color: transparent;
     position: relative;
@@ -39,11 +39,11 @@ body{
 
 .box:hover {
     border: 2px solid #358ae0;
-    width: 140px;
-    height: 40px;
+    width: 8.75rem;
+    height: 2.5rem;
     color: #dadada;
     font-weight: 700;
-    font-size: 15px;
+    font-size: 0.938rem;
     left: 0;
     transition: 2s;
 
@@ -85,23 +85,23 @@ ul{
 .body{
     display: flex;
     justify-content: center;
-    gap: -40px;
+    gap: -2.5rem;
     align-items: center;
     text-align: center;
 }
 
 .hero{
-    height: 850px;
+    height: 53.125rem;
 }
 
 h1 {
-    font-size: 40px;
+    font-size: 2.5rem;
     color: #358ae0;
     font-weight: bolder;
 }
 
 h2{
-    font-size: 30px;
+    font-size: 1.875rem;
 }
 
 .h2{
@@ -110,14 +110,14 @@ h2{
 
 .CTA_btn{
     display: flex;
-    gap: 20px;
+    gap: 1.25rem;
     justify-content: center;
 }
 
 .CTA1{
-    height: 40px;
-    width: 150px;
-    border-radius: 20px;
+    height: 2.5rem;
+    width: 9.375rem;
+    border-radius: 1.25rem;
     background-color: transparent;
     border-color: rgb(56, 55, 55);
     transition: 2s;
@@ -130,9 +130,9 @@ h2{
 }
 
 .CTA2{
-    height: 40px;
-    width: 150px;
-    border-radius: 20px;
+    height: 2.5rem;
+    width: 9.375rem;
+    border-radius: 1.25rem;
     background-color: rgb(56, 55, 55);
     border-color: transparent;
 }
@@ -167,13 +167,13 @@ li{
 .small_links{
     display: flex;
     justify-content: center;
-    gap: 10px;
-    margin-top: 20px;
+    gap: 0.625rem;
+    margin-top: 1.25rem;
 }
 
 
 .small_links a img{
-    width: 40px;
+    width: 2.5rem;
 }
 
 
@@ -203,14 +203,14 @@ li:hover::after{
 .about_section h2 {
     display: flex;
     justify-content: center;
-    margin: 0px;
+    margin: 0rem;
     font-size: large;
 }
 
 .about_section h1{
     display: flex;
     justify-content: center;
-    margin-top: 0px;
+    margin-top: 0rem;
 }
 
 .about_container {
@@ -228,7 +228,7 @@ li:hover::after{
 
 .about_image img{
     width: 100%;
-    border-radius: 20px;
+    border-radius: 1.25rem;
 }
 
 .about_text{
@@ -240,32 +240,32 @@ li:hover::after{
 }
 
 button img{
-    height: 50px;
-    margin-top: 20px;
+    height: 3.125rem;
+    margin-top: 1.25rem;
 }
 
 button p{
     font-size: large;
-    line-height: 10px;
+    line-height: 0.625rem;
 }
 
 .about_btn{
     display: flex;
     justify-content: center;
-    gap: 40px;
+    gap: 2.5rem;
 }
 
 .experience{
-    width: 500px;
-    border-radius: 40px;
+    width: 31.25rem;
+    border-radius: 2.5rem;
     border-color: rgb(56, 55, 55);
     background-color: transparent;
     color: rgb(56, 55, 55);
 }
 
 .education{
-    width: 500px;
-    border-radius: 40px;
+    width: 31.25rem;
+    border-radius: 2.5rem;
     border-color: rgb(56, 55, 55);
     background-color: transparent;
     color: rgb(56, 55, 55);
@@ -273,8 +273,8 @@ button p{
 
 .tabs{
     display: flex;
-    gap: 30px;
-    margin-left: 30px;
+    gap: 1.875rem;
+    margin-left: 1.875rem;
 }
 
 .tabs p{
@@ -310,11 +310,11 @@ button p{
 }
 
 .tabs_contents ul li{
-    margin-bottom: 10px;
+    margin-bottom: 0.625rem;
 }
 
 span{
-    line-height: 40px !important;
+    line-height: 2.5rem !important;
     font-weight: bold;
 }
 
@@ -338,20 +338,20 @@ span{
 }
 
 .about_container1{
-    height: 1080px;
-    margin-top: 60px;
+    height: 67.5rem;
+    margin-top: 3.75rem;
 }
 
 .experience_btn{
     display: flex;
     justify-content: center;
-    gap: 90px;
+    gap: 5.625rem;
 }
 
 .experience_btn button{
-    width: 800px;
-    border-radius: 40px;
-    height: 500px;
+    width: 50rem;
+    border-radius: 2.5rem;
+    height: 31.25rem;
     background-color: #dadada;
     border-color: rgb(56, 55, 55);
     transition: 3s;
@@ -360,28 +360,28 @@ span{
 .evaluation{
     display: flex;
     justify-content: space-around;
-    gap: 40px;
+    gap: 2.5rem;
 }
 
 .left div{
     display: flex;
-    gap: 20px;
+    gap: 1.25rem;
     align-items: center;
 }
 
 .right div{
     display: flex;
-    gap: 20px;
+    gap: 1.25rem;
     align-items: center;
 }
 
 .right div img{
-    height: 30px;
+    height: 1.875rem;
 
 }
 
 .left div img{
-    height: 30px;
+    height: 1.875rem;
 
 }
 
@@ -391,41 +391,46 @@ span{
 }
 
 .about_section{
-    margin-bottom: 150px;
+    margin-bottom: 9.375rem;
 }
 
 .experience_btn button:hover{
-    width: 850px;
-    border-radius: 40px;
-    height: 500px;
+    width: 53.125rem;
+    border-radius: 2.5rem;
+    height: 31.25rem;
     border-color: #358ae0;
     transition: 5s;
 }
 
 .experience_section{
-    height: 1000px;
+    height: 62.5rem;
 }
 
 .project {
     display: flex;
-    justify-content: center;
-    gap: 10rem;
+    justify-content: space-around;
+    gap: 5rem;
+    overflow-x: auto;
+}
+
+.project::-webkit-scrollbar{
+    display: none;
 }
 
 .buttons{
     border-color: rgb(56, 55, 55);
     border: 2px solid;
-    width: 400px;
-    height: 550px;
+    width: 25rem;
+    height: 34.375rem;
     align-items: center;
     align-content: center;
-    border-radius: 20px;
+    border-radius: 1.25rem;
     transition: 1s;
 }
 
 .buttons:hover{
-    height: 560px;
-    width: 430px;
+    height: 35rem;
+    width: 26.875rem;
     border-color: #358ae0;
     transform: translateY(4rem);
 }
@@ -454,9 +459,9 @@ span{
 }
 
 .button div button{
-    height: 40px;
-    width: 90px;
-    border-radius: 30px;
+    height: 2.5rem;
+    width: 5.625rem;
+    border-radius: 1.875rem;
     border: 2px solid;
     border-color: rgb(56, 55, 55);
     background-color: transparent;
@@ -496,6 +501,11 @@ span{
     gap: 3rem;
     margin-left: 4rem;
     margin-right: 4rem;
+    overflow-x: auto;
+}
+
+.serv-btn::-webkit-scrollbar{
+    display: none;
 }
 
 .serv-btn button{
@@ -715,4 +725,303 @@ form input, form textarea{
 .boxxx p{
     font-weight: normal;
     font-size: large;
+}
+
+.nav .menu{
+    width: 30px;
+    display: none;
+}
+
+
+/*-----------------CSS for small screens--------------------*/
+@media only screen and (max-width: 600px){
+
+    .hero{
+    height: 30.125rem;
+    padding-bottom: 120%;
+    justify-content: center;
+    display: flex;
+    }
+
+    .body{
+        justify-content: unset;
+    }
+
+    body{
+        overflow-x: hidden;
+    }
+
+
+    .hero_img{
+        align-items: center;
+    justify-content: center;
+    display: flex;
+    }
+
+
+    .hero_text{
+        margin-top: 50%;
+        margin-left: -450px;
+
+    }
+
+    h1 {
+    font-size: 28px;
+    color: #358ae0;
+    font-weight: bolder;
+}
+
+h2{
+    font-size: 30px;
+}
+
+.h2{
+    font-weight: 550;
+}
+
+.CTA_btn{
+    display: flex;
+    gap: 1.25rem;
+    justify-content: center;
+}
+
+.CTA1{
+    height: 2.5rem;
+    width: 9.375rem;
+    border-radius: 1.25rem;
+    background-color: transparent;
+    border-color: rgb(56, 55, 55);
+    transition: 2s;
+}
+
+.CTA1:hover{
+    background-color: rgb(56, 55, 55);
+    border-color: rgb(56, 55, 55);
+    transition: 2s;
+}
+
+.CTA2{
+    height: 2.5rem;
+    width: 9.375rem;
+    border-radius: 1.25rem;
+    background-color: rgb(56, 55, 55);
+    border-color: transparent;
+}
+
+.nav .menu{
+    width: 22px;
+    display: block;
+    opacity: 1;
+}
+
+.nav ul{
+    background: #bbbbbb;
+    position: fixed;
+    top: 0;
+    right: -300px;
+    width: 200px;
+    height: 100vh;
+    padding-top: 50px;
+    max-width: 200px;
+    opacity: 0.8;
+    display: block;
+    z-index: 2;
+    transition: 2s;
+}
+
+.nav ul li{
+    display: block;
+    margin: 25px;
+}
+
+.nav ul .menu{
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    cursor: pointer;
+}
+
+.about_container1{
+    max-width: 600px;
+    position: relative;
+}
+
+.experience{
+    position: relative;
+    width: 250px;
+    margin-bottom: 20px;
+    height: 200px;
+    margin-left: 180px;
+    margin-top: -50px;
+}
+
+.education{
+    position: relative;
+    width: 420px;
+    margin-right: 50px;
+}
+
+.about_btn{
+    display: block;
+    margin-right: -40px;
+    margin-top: -80px;
+    
+}
+
+.about_image{
+    position: absolute;
+    margin-bottom: 855px;
+    max-width: 175px;
+    margin-right: 260px;
+    margin-top: 1.9rem;
+    
+}
+.about_image img{
+    width: 90%;
+    border-radius: 16px;
+
+}
+
+button h2{
+    font-size: large;
+    line-height: 0.5rem;
+}
+
+.navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-top: -4rem;
+}
+
+.experience_section{
+    margin-top: 10rem;
+    position: relative;
+}
+
+.experience_btn{
+    max-width: 600px;
+    display: block;
+    align-items: center;
+    margin-left: 1.5rem;
+    position: relative;
+    margin-right: 1.5rem;
+}
+
+.experience_btn button{
+    width: 420px;
+    margin-bottom: 2rem;
+}
+
+.experience_btn button:hover{
+    width: 450px;
+    border-radius: 2.5rem;
+    height: 31.25rem;
+    border-color: #358ae0;
+    transition: 5s;
+}
+
+
+
+
+.project_section{
+    margin-top: 400px;
+
+}
+
+.project{
+    margin-top: -90px;
+    gap: 40px;
+    overflow-x: auto;
+    /*scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scroll-behavior: smooth;*/
+    height: 500px;
+    margin-left: 12%;
+    margin-right: 12%;
+    align-self: first baseline;
+}
+
+.project::-webkit-scrollbar{
+    display: none;
+}
+
+.project .buttons{
+    height: 400px;
+    width: 400px;
+}
+
+
+
+
+
+
+.serv-btn{
+    margin-top: -60px;
+    overflow-x: auto;
+}
+
+.serv-btn button{
+    height: 200px;
+    width: 200px !important;
+}
+
+.serv-btn button p{
+    display: none;
+}
+
+.serv-btn button img{
+    height: 40px;
+    margin-left: 12%;
+}
+
+.serv-btn button h2{
+    line-height: 20px;
+    margin-left: 12%;
+    width: 190px;
+}
+
+.serv-btn button:hover{
+    height: 200px;
+}
+
+.serv-btn::-webkit-scrollbar{
+    display: none;
+}
+
+
+.Contact_Section{
+    display: block;
+    margin-top: -380px;
+    margin-left: 12%;
+}
+
+.contact-left{
+    margin-left: -8%;
+}
+
+.contact-left .social{
+
+}
+
+.contact-left .socials{
+    margin-top: -2rem;
+
+}
+
+.social p{
+    font-size: 22px;
+}
+
+.socials p{
+    font-size: 22px;
+}
+
+.contact-left .link{
+        margin-top: -1rem;
+        margin-bottom: -2rem;
+}
+
 }

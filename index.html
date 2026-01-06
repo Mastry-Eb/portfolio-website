@@ -19,13 +19,15 @@
         <P class="log">Portfolio</P>
 
         <div class="nav">
-            <ul class="nav-list">
+            <ul class="nav-list" id="sidemenu">
                 <li><a href="#about">About</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#project">Projects</a></li>
                 <li><a href="#service">Services</a></li>
                 <li><a href="#contact">Contact</a></li>
+                <img src="Assests/cancel.png" alt="" class="menu" onclick="closemenu()">
             </ul>
+            <img src="Assests/menu.png" alt="" class="menu" onclick="openmenu()">
         </div>
     </div>
 
@@ -239,10 +241,10 @@
             <h1>Projects</h1>
         </div>
 
-        <div class="project">
+        <div class="project" id="carousel">
 
 
-            <div class="buttons">
+            <div class="buttons" id="track">
                 <div class="button">
                     <img src="Assests/Untitled-1.png" alt="">
                     <p>Graphics Design</p>
@@ -273,6 +275,30 @@
                     <div>
                         <button><a href="">GitHub</a></button>
                         <button><a href="">Live Demo</a></button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="buttons">
+                <div class="button">
+                    <img src="Assests/Untitled-1.png" alt="">
+                    <p>UI/UX</p>
+                    <div>
+                        <button><a href="">Figma</a></button>
+                        <button><a href="">LinkedIn</a></button>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="buttons" id="track">
+                <div class="button">
+                    <img src="Assests/Untitled-1.png" alt="">
+                    <p>Graphics Design</p>
+                    <div>
+                        <button><a href="">Figma</a></button>
+                        <button><a href="">LinkedIn</a></button>
                     </div>
                 </div>
             </div>
@@ -328,12 +354,12 @@
     <div class="Contact_Section" id="contact">
         <div class="contact-left">
             <h1>Contact Me</h1>
-            <div>
+            <div class="social">
                 <img src="Assests/telegram (1).png" alt="">
                 <p>mastereb44@gmail.com</p>
             </div>
 
-            <div>
+            <div class="socials">
                 <img src="Assests/whatsapp.png" alt="">
                 <p>+238028670974</p>
             </div>
@@ -441,6 +467,61 @@
         }
         
     </script>
+
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+            
+        }
+
+        function closemenu(){
+            sidemenu.style.right = "-300px";
+            
+        }
+
+
+    </script>
+
+    <script>
+    //const carousel = document.getElementById('carousel');
+    //const track = document.getElementById('track');
+    //const slideWidth = 310; // 300px width + 10px gap
+    //const totalSlides = track.children.length / 2; // original slides count
+
+    //let scrollSpeed = 1;
+    //let animationId = null;
+
+    //function autoScroll() {
+     // carousel.scrollLeft += scrollSpeed;
+
+      // If we've scrolled through the first full set of slides
+     // if (carousel.scrollLeft >= slideWidth * totalSlides) {
+        // Instantly reset to the start (visually identical)
+     //   carousel.scrollLeft = 0;
+     // }
+
+      //animationId = requestAnimationFrame(autoScroll);
+   // }
+
+    // Start auto-scrolling
+    //autoScroll();
+
+    // Pause on hover
+    //carousel.addEventListener('mouseenter', () => {
+     // if (animationId) {
+      //  cancelAnimationFrame(animationId);
+       // animationId = null;
+     // }
+    //});
+
+    //carousel.addEventListener('mouseleave', () => {
+    //  if (!animationId) {
+    //    autoScroll();
+     // }
+   // });
+  </script>
 
 </body>
 </html>
